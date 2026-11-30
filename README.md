@@ -13,7 +13,7 @@
 | 版本 | 规格 | ZIP 大小 | 下载 |
 | --- | --- | ---: | --- |
 | 240Lite | 240×240，单张不超过 500 KiB | 62.2 MiB | [下载轻量版](https://github.com/YuAiXi0914/gemini-catgirl-stickers/releases/download/v2026.11.30/gemini-catgirl-stickers-gif-240-500k.zip) |
-| 720HD | 720×720 | 240.1 MiB | [下载高清版](https://github.com/YuAiXi0914/gemini-catgirl-stickers/releases/download/v2026.11.30/gemini-catgirl-stickers-gif-720-hd.zip) |
+| 720HD | 720×720 | 240.8 MiB | [下载高清版](https://github.com/YuAiXi0914/gemini-catgirl-stickers/releases/download/v2026.11.30/gemini-catgirl-stickers-gif-720-hd.zip) |
 
 两个版本包含同一套动作，ZIP 中另附透明立绘、预览图和表情清单。
 

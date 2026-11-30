@@ -1,0 +1,2590 @@
+{
+  "schema_version": 1,
+  "id": "gemini-catgirl-stickers",
+  "name": "Gemini猫猫娘表情包（240P轻量版）",
+  "version": "2026.11.30",
+  "description": "收录 166 个 Gemini猫猫娘 240×240 透明动态 GIF 表情（单张 ≤500KB），由 720P 超清母版 3 倍超采样压制，按 15 个聊天语义类别整理，适配 AstrBot meme_manager。",
+  "author": "外观图层由 Gemini 4 Neon 调用 ChatGPT 6.2sol 完成，素材整理与组装由 Gemini 4 Neon 完成；基础骨架与预设动作来自 EmoteLab CoffeeBean；形象来源：ZipZipPipe",
+  "license": "",
+  "tags": [
+    "cat",
+    "chibi",
+    "animated",
+    "gif",
+    "240p",
+    "lite",
+    "emotelab",
+    "astrbot",
+    "meme-manager"
+  ],
+  "format": "gif-240-500k",
+  "icon": "previews/cover.jpg",
+  "previews": [
+    "previews/cover.jpg",
+    "previews/overview.webp",
+    "previews/overview.png",
+    "previews/全部166张总览图.png"
+  ],
+  "compat": {
+    "min_plugin_version": "4.0.0"
+  },
+  "categories": {
+    "angry": {
+      "description": "用于表达生气、反对、责备、拍桌或带夸张动作的强烈吐槽；避免用于严肃冲突。"
+    },
+    "comfort": {
+      "description": "用于摸头、安慰、自我安慰、友好接触或表示事情仍可控制。"
+    },
+    "confused": {
+      "description": "用于疑惑、思考、发呆、头晕或遇到难以理解的信息时。"
+    },
+    "entertainment": {
+      "description": "用于唱歌、跳舞、游戏、应援、画画、摆动及其他轻松娱乐活动。"
+    },
+    "food": {
+      "description": "用于吃饭、喝饮料、馋嘴、吃瓜、甜点、补水或等待开饭的场景。"
+    },
+    "greeting": {
+      "description": "用于打招呼、到达、冒泡、提醒对方注意或开始互动。"
+    },
+    "happy": {
+      "description": "用于大笑、庆祝、摇尾巴、胜利或明显愉快的正向反馈。"
+    },
+    "like": {
+      "description": "用于点赞、认同、喜爱、比心、眨眼或温和的积极回应。"
+    },
+    "mischief": {
+      "description": "用于吐舌、轻咬、恶作剧、调皮耍宝等轻松互动场景；不用于恶意攻击。"
+    },
+    "money": {
+      "description": "用于红包、打赏、付款、刷卡或与金钱奖励相关的玩笑。"
+    },
+    "sad": {
+      "description": "用于哭泣、受挫、害怕、受伤、尴尬失败或表达低落情绪。"
+    },
+    "shy": {
+      "description": "用于害羞、脸红、紧张、收到赞美或俏皮卖萌的场景。"
+    },
+    "sleep": {
+      "description": "用于疲倦、休息、睡觉、打盹、低电量或需要暂时放空时。"
+    },
+    "surprised": {
+      "description": "用于惊吓、意外、期待落地或突然发生有趣事件时。"
+    },
+    "work": {
+      "description": "用于工作、打字、忙碌、摸鱼、直播或任务推进等场景。"
+    }
+  },
+  "category_counts": {
+    "angry": 17,
+    "comfort": 5,
+    "confused": 14,
+    "entertainment": 23,
+    "food": 11,
+    "greeting": 10,
+    "happy": 6,
+    "like": 18,
+    "mischief": 7,
+    "money": 10,
+    "sad": 15,
+    "shy": 6,
+    "sleep": 8,
+    "surprised": 6,
+    "work": 10
+  },
+  "total_stickers": 166,
+  "over_500k_count": 0,
+  "total_bytes": 57386570,
+  "stickers": [
+    {
+      "id": "001",
+      "name": "通知提示Bits",
+      "category": "money",
+      "animation": "ANIM/Alert-Bits",
+      "path": "memes/money/001_通知提示Bits.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 1.733,
+      "bytes": 315405,
+      "sha256": "2221a1cde6b175fe6f797f0dfa867e824eb9426c9f1cb809ea95bd98b24dd927"
+    },
+    {
+      "id": "002",
+      "name": "通知提示硬币",
+      "category": "money",
+      "animation": "ANIM/Alert-Donation",
+      "path": "memes/money/002_通知提示硬币.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 1.733,
+      "bytes": 322055,
+      "sha256": "d90b069b579c5c81927eb4cb6dab33a68c47d05eec2a4165b958152fb31491c1"
+    },
+    {
+      "id": "003",
+      "name": "通知提示爱心喜欢",
+      "category": "like",
+      "animation": "ANIM/Alert-Heart",
+      "path": "memes/like/003_通知提示爱心喜欢.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 1.733,
+      "bytes": 316981,
+      "sha256": "ff78a908c26f84c57d1682817ab653594cbbb8a964748086eadf5a418f0ad1c2"
+    },
+    {
+      "id": "004",
+      "name": "通知提示点赞",
+      "category": "like",
+      "animation": "ANIM/Alert-Like",
+      "path": "memes/like/004_通知提示点赞.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 1.733,
+      "bytes": 316272,
+      "sha256": "728fe9fc8752c5a0eff1b4cf584c468d0ea282a954a123909730d6faec6409a6"
+    },
+    {
+      "id": "005",
+      "name": "通知提示星星收藏",
+      "category": "like",
+      "animation": "ANIM/Alert-Star",
+      "path": "memes/like/005_通知提示星星收藏.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 1.733,
+      "bytes": 315060,
+      "sha256": "2834216a86df7812fe006ecdf38cc12018f029d0796e5cdfb799e74a2155ad06"
+    },
+    {
+      "id": "006",
+      "name": "生气",
+      "category": "angry",
+      "animation": "ANIM/Angry",
+      "path": "memes/angry/006_生气.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 397737,
+      "sha256": "03ba4e29e56c77d4f2bf937230f3776959382c386a74be33172d696001edc537"
+    },
+    {
+      "id": "007",
+      "name": "到达",
+      "category": "greeting",
+      "animation": "ANIM/Arrive",
+      "path": "memes/greeting/007_到达.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 31,
+      "duration_s": 2.1,
+      "bytes": 478239,
+      "sha256": "65dcbf0182f8ff3b9d80cb8c7f40d2a9f4d1d3a43a5d78b6bb309d634f357122"
+    },
+    {
+      "id": "008",
+      "name": "到达(拿筷子)",
+      "category": "food",
+      "animation": "ANIM/Arrive-Chopstick",
+      "path": "memes/food/008_到达(拿筷子).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.2,
+      "bytes": 394604,
+      "sha256": "3f9f2a671f2614c678e672bc590d9cad53ec100115a8ff50432a80a4217ad237"
+    },
+    {
+      "id": "009",
+      "name": "到达(拿勺子)",
+      "category": "food",
+      "animation": "ANIM/Arrive-Spoon",
+      "path": "memes/food/009_到达(拿勺子).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.2,
+      "bytes": 394181,
+      "sha256": "b658d45b2d1c0d8c5336fa94968afbe5b0070fce69cc16cec293d671ef9c76eb"
+    },
+    {
+      "id": "010",
+      "name": "摇铃",
+      "category": "greeting",
+      "animation": "ANIM/Bell",
+      "path": "memes/greeting/010_摇铃.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 242640,
+      "sha256": "a50cf3f36d0e8ab1b794af3dcb71193b38aea2e45af4ab832c9e4ef951f5a8bc"
+    },
+    {
+      "id": "011",
+      "name": "敲头",
+      "category": "sad",
+      "animation": "ANIM/Bonk",
+      "path": "memes/sad/011_敲头.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 12,
+      "duration_s": 0.6,
+      "bytes": 262493,
+      "sha256": "7a540bafdf3043189a5bf0dd44486747d2c3f294e4d59f885dde2ac95771fd30"
+    },
+    {
+      "id": "012",
+      "name": "Bug",
+      "category": "sad",
+      "animation": "ANIM/Bug",
+      "path": "memes/sad/012_Bug.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 402380,
+      "sha256": "207bf65b46a3da598f99dafd357136dd565ec93e2a63591a9ea7bd26a4081f68"
+    },
+    {
+      "id": "013",
+      "name": "按钮",
+      "category": "mischief",
+      "animation": "ANIM/Button",
+      "path": "memes/mischief/013_按钮.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.333,
+      "bytes": 171025,
+      "sha256": "95178b18fc4e8276c76f3b505901d89f66683a64cd95afe951f1d00caf9bb659"
+    },
+    {
+      "id": "014",
+      "name": "蛋糕",
+      "category": "food",
+      "animation": "ANIM/Cake",
+      "path": "memes/food/014_蛋糕.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 1.533,
+      "bytes": 321580,
+      "sha256": "9854e9daba4d33fa707b76d18e75a0d533f9204c556069c4597914d3379ee6d5"
+    },
+    {
+      "id": "015",
+      "name": "刷卡",
+      "category": "money",
+      "animation": "ANIM/CardSwipe",
+      "path": "memes/money/015_刷卡.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 424845,
+      "sha256": "6cc3b3d2078e303bdb090faa214466ef3bd80d68ed23491d5164ceed2c4c08b8"
+    },
+    {
+      "id": "016",
+      "name": "抓拍(手机)",
+      "category": "entertainment",
+      "animation": "ANIM/Caught-Phone",
+      "path": "memes/entertainment/016_抓拍(手机).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 26,
+      "duration_s": 1.667,
+      "bytes": 496663,
+      "sha256": "f5cdf5363a5d634dbbd6ae94d85b643ab0cfa10a5778584ed89c63743213b561"
+    },
+    {
+      "id": "017",
+      "name": "抓拍(摄像机)",
+      "category": "entertainment",
+      "animation": "ANIM/Caught-VideoCamera",
+      "path": "memes/entertainment/017_抓拍(摄像机).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 25,
+      "duration_s": 1.667,
+      "bytes": 465512,
+      "sha256": "3c876390c1fa7cacef36ea124efd9379f5e2fa4b70fa484b1d5ddcca93d3e4f5"
+    },
+    {
+      "id": "018",
+      "name": "庆祝",
+      "category": "happy",
+      "animation": "ANIM/Celebration",
+      "path": "memes/happy/018_庆祝.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 282339,
+      "sha256": "a36bf927b23d5979eff44a87ee1fd43475b064afcd85a4be7ebbcbd6371df49e"
+    },
+    {
+      "id": "019",
+      "name": "加油",
+      "category": "like",
+      "animation": "ANIM/Cheer",
+      "path": "memes/like/019_加油.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 425757,
+      "sha256": "e0f20128a41765c0e33593204e5849196b2bf3097e3276bb62cdccd6a12260c5"
+    },
+    {
+      "id": "020",
+      "name": "干杯",
+      "category": "food",
+      "animation": "ANIM/Cheers",
+      "path": "memes/food/020_干杯.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 278080,
+      "sha256": "86e3d1a4ca5c67e2f01d7dd7f58e7fe1a8824263aaf557371252ca56ac356fe1"
+    },
+    {
+      "id": "021",
+      "name": "奶酪糊脸",
+      "category": "surprised",
+      "animation": "ANIM/CheeseSlap",
+      "path": "memes/surprised/021_奶酪糊脸.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 21,
+      "duration_s": 1.333,
+      "bytes": 456893,
+      "sha256": "995c4c49a10e6588fcc0ed25c12cb38d9b1816af6b0c27a542a6a9f2b609a07c"
+    },
+    {
+      "id": "022",
+      "name": "小丑1",
+      "category": "mischief",
+      "animation": "ANIM/Clown-1",
+      "path": "memes/mischief/022_小丑1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 31,
+      "duration_s": 2.333,
+      "bytes": 465845,
+      "sha256": "7466518acca81faec6cb4f94558c2887b07e16b488ff26d7ba0a9ae85fa6cc58"
+    },
+    {
+      "id": "023",
+      "name": "小丑2",
+      "category": "mischief",
+      "animation": "ANIM/Clown-2",
+      "path": "memes/mischief/023_小丑2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 2.0,
+      "bytes": 290073,
+      "sha256": "d31affe05d4a2a889cc6306bf6743ac298c37f405ec8b591e3bfd363c5cddb45"
+    },
+    {
+      "id": "024",
+      "name": "摇可乐",
+      "category": "food",
+      "animation": "ANIM/CokeShake",
+      "path": "memes/food/024_摇可乐.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.267,
+      "bytes": 172915,
+      "sha256": "69a1c1260e54222c14a3bac451081b094be77adb310094c7f4649c69d3979ee9"
+    },
+    {
+      "id": "025",
+      "name": "自我安慰",
+      "category": "sad",
+      "animation": "ANIM/Copium",
+      "path": "memes/sad/025_自我安慰.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 19,
+      "duration_s": 1.867,
+      "bytes": 372150,
+      "sha256": "2a62793e5370f4a23b8174f9e266da70f5abfadc8b72451813d87332ef017838"
+    },
+    {
+      "id": "026",
+      "name": "撬棍1",
+      "category": "angry",
+      "animation": "ANIM/Crowbar-1",
+      "path": "memes/angry/026_撬棍1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 12,
+      "duration_s": 1.167,
+      "bytes": 304666,
+      "sha256": "6b30ce875a9ca19160d83e80b969aa9957850b503f6de55f89e77943ea6e6127"
+    },
+    {
+      "id": "027",
+      "name": "撬棍2",
+      "category": "angry",
+      "animation": "ANIM/Crowbar-2",
+      "path": "memes/angry/027_撬棍2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 15,
+      "duration_s": 1.5,
+      "bytes": 301176,
+      "sha256": "4bb9c6ea2b994950e2ad81ad21a59faeb3cd00fc9ff7afffad166bbcc942a18e"
+    },
+    {
+      "id": "028",
+      "name": "撬棍3",
+      "category": "angry",
+      "animation": "ANIM/Crowbar-3",
+      "path": "memes/angry/028_撬棍3.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 1.333,
+      "bytes": 284723,
+      "sha256": "05f3c23209a7a5a3232e5dfbbc5689e639a7bfae75c68de61e6ded81b2e53ff6"
+    },
+    {
+      "id": "029",
+      "name": "哭1",
+      "category": "sad",
+      "animation": "ANIM/Cry-1",
+      "path": "memes/sad/029_哭1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 397419,
+      "sha256": "eabc3ea8b60d9c8925b673ec3a6c0b8843bd63b810ff7604336e3ed77dc45162"
+    },
+    {
+      "id": "030",
+      "name": "哭2",
+      "category": "sad",
+      "animation": "ANIM/Cry-2",
+      "path": "memes/sad/030_哭2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.967,
+      "bytes": 405009,
+      "sha256": "5c28211897ed2293e0ece6b6eafae6c533fe1af6ecad11887ffa6dc4e775d763"
+    },
+    {
+      "id": "031",
+      "name": "哭3",
+      "category": "sad",
+      "animation": "ANIM/Cry-3",
+      "path": "memes/sad/031_哭3.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 233167,
+      "sha256": "234d2a1b7150e2b074fabfbe1c2b035743a3f21b60f2621c65b0778be900b7a6"
+    },
+    {
+      "id": "032",
+      "name": "跳舞1",
+      "category": "entertainment",
+      "animation": "ANIM/Dance-1",
+      "path": "memes/entertainment/032_跳舞1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 397753,
+      "sha256": "6c03d96ce45cd7d5b31034b79f692386aa2ae14eb8f9aa08404f875b5bb71ddf"
+    },
+    {
+      "id": "033",
+      "name": "跳舞(Caramelldansen)",
+      "category": "entertainment",
+      "animation": "ANIM/Dance-Caramelldansen",
+      "path": "memes/entertainment/033_跳舞(Caramelldansen).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 279504,
+      "sha256": "6aa4f04326dd32c2e6119bfb633777401c88ed856118399458a56183b9697530"
+    },
+    {
+      "id": "034",
+      "name": "跳舞(Helltaker)",
+      "category": "entertainment",
+      "animation": "ANIM/Dance-Helltaker",
+      "path": "memes/entertainment/034_跳舞(Helltaker).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 424703,
+      "sha256": "88c5157193935733b6d3ecd14767f2cf41c6f31d2eeedb321fdbdc9ca02f5c02"
+    },
+    {
+      "id": "035",
+      "name": "跳舞(低皮质醇)",
+      "category": "entertainment",
+      "animation": "ANIM/Dance-LowCortisol",
+      "path": "memes/entertainment/035_跳舞(低皮质醇).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 281294,
+      "sha256": "ff17ed28f1bf343bf20f6af44a57f76552f09fd8acc8c850eba7b868b4992dfa"
+    },
+    {
+      "id": "036",
+      "name": "舞蹈(散味)",
+      "category": "entertainment",
+      "animation": "ANIM/Dance-Scuba",
+      "path": "memes/entertainment/036_舞蹈(散味).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 276247,
+      "sha256": "21111894e63c6ec24cd9f92fbb3d3e9261f8ec80d94ae2f47b3fcbb3f10239f6"
+    },
+    {
+      "id": "037",
+      "name": "死亡",
+      "category": "sad",
+      "animation": "ANIM/Dead",
+      "path": "memes/sad/037_死亡.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.4,
+      "bytes": 289642,
+      "sha256": "c126bd6b43151b60b550faa763a6c656a86dec46d9f5461e88290c99a5e6801a"
+    },
+    {
+      "id": "038",
+      "name": "头晕",
+      "category": "confused",
+      "animation": "ANIM/Dizzy",
+      "path": "memes/confused/038_头晕.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 286954,
+      "sha256": "14134011980681645ec6e27803701c7444a17d17190144d2a99b891657022264"
+    },
+    {
+      "id": "039",
+      "name": "喝(饮料杯)",
+      "category": "food",
+      "animation": "ANIM/Drink-BeverageCup",
+      "path": "memes/food/039_喝(饮料杯).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 273913,
+      "sha256": "5fa81f3a320ace48b7ffa9012d92073e643f0418d8ef16a6a24fffce45add5e5"
+    },
+    {
+      "id": "040",
+      "name": "驾驶",
+      "category": "entertainment",
+      "animation": "ANIM/Drive",
+      "path": "memes/entertainment/040_驾驶.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 235389,
+      "sha256": "8931ec78917a279ee4eb98836d50afc8be7c4d542e9f4ff15f47dd2de34a64dc"
+    },
+    {
+      "id": "041",
+      "name": "馋(筷子)",
+      "category": "food",
+      "animation": "ANIM/Drooling-Chopstick",
+      "path": "memes/food/041_馋(筷子).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 283699,
+      "sha256": "456de6f611ce0d029aba6246ce89c38df5cd0d842c3aae2f4986a479c4c0cd83"
+    },
+    {
+      "id": "042",
+      "name": "馋(刀叉)",
+      "category": "food",
+      "animation": "ANIM/Drooling-ForkKnife",
+      "path": "memes/food/042_馋(刀叉).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 279877,
+      "sha256": "2910394ac2952a66e72f50c47f481ee92160f0185434265bb72c36ce5fa628c5"
+    },
+    {
+      "id": "043",
+      "name": "呆1",
+      "category": "confused",
+      "animation": "ANIM/Dum-1",
+      "path": "memes/confused/043_呆1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 427799,
+      "sha256": "f6413e25c57306674f42c3570555ea6c879e18ffffeedd1ae9997823387b4f19"
+    },
+    {
+      "id": "044",
+      "name": "呆2",
+      "category": "confused",
+      "animation": "ANIM/Dum-2",
+      "path": "memes/confused/044_呆2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 26,
+      "duration_s": 1.667,
+      "bytes": 491239,
+      "sha256": "083e3eb34733bc9ca3e7ab1f45f92a39a9fb7c640bcc85fadc69818d233f86e1"
+    },
+    {
+      "id": "045",
+      "name": "呆3",
+      "category": "confused",
+      "animation": "ANIM/Dum-3",
+      "path": "memes/confused/045_呆3.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 2.0,
+      "bytes": 360834,
+      "sha256": "727b24513c2130e79b2abb9783fc1090125695ec801d07caf8d123ccb477450d"
+    },
+    {
+      "id": "046",
+      "name": "呆(贴纸)1",
+      "category": "confused",
+      "animation": "ANIM/Dum-Sticker-1",
+      "path": "memes/confused/046_呆(贴纸)1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 430412,
+      "sha256": "dad52e3857d8fe530796546d0f25dc3520575319b81e912060c9ef8c50544956"
+    },
+    {
+      "id": "047",
+      "name": "呆(贴纸)2",
+      "category": "confused",
+      "animation": "ANIM/Dum-Sticker-2",
+      "path": "memes/confused/047_呆(贴纸)2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 26,
+      "duration_s": 1.667,
+      "bytes": 489378,
+      "sha256": "ea2c8f2112e4f6c224e619e8fb6384dc828e13ebc4e62c4257dacd2f9e0c63f2"
+    },
+    {
+      "id": "048",
+      "name": "呆(贴纸)3",
+      "category": "confused",
+      "animation": "ANIM/Dum-Sticker-3",
+      "path": "memes/confused/048_呆(贴纸)3.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 18,
+      "duration_s": 2.0,
+      "bytes": 363813,
+      "sha256": "3ad19d9c2b80e5c9cb302367b0424919dc3c77d1e4f6f6e81ed8c8e84700b6a5"
+    },
+    {
+      "id": "049",
+      "name": "复活节",
+      "category": "entertainment",
+      "animation": "ANIM/Easter",
+      "path": "memes/entertainment/049_复活节.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.533,
+      "bytes": 277372,
+      "sha256": "b0368da39b5c8b89cf81619a6ac61dd41bd38b835e5b9e28e6e1319be7564d75"
+    },
+    {
+      "id": "050",
+      "name": "吃(甜甜圈)",
+      "category": "food",
+      "animation": "ANIM/Eat-Donut",
+      "path": "memes/food/050_吃(甜甜圈).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 4.0,
+      "bytes": 396918,
+      "sha256": "a477e726bcf90dc767204934fb9236e73807a94058117a933bb28f237a83be7b"
+    },
+    {
+      "id": "051",
+      "name": "吃(爆米花)",
+      "category": "food",
+      "animation": "ANIM/Eat-Popcorn",
+      "path": "memes/food/051_吃(爆米花).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 17,
+      "duration_s": 1.667,
+      "bytes": 332695,
+      "sha256": "8d21de03ab71143cc037cc833599a222f07f0592f1fb3a47e3d1a32c5ddda2ef"
+    },
+    {
+      "id": "052",
+      "name": "吃(西瓜)",
+      "category": "food",
+      "animation": "ANIM/Eat-Watermelon",
+      "path": "memes/food/052_吃(西瓜).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.4,
+      "bytes": 169090,
+      "sha256": "7730395f2de9385470cee96cc4791088a9e8ac6711051dd710bcb556801c6f1a"
+    },
+    {
+      "id": "053",
+      "name": "电风扇1",
+      "category": "sleep",
+      "animation": "ANIM/ElectricFan-1",
+      "path": "memes/sleep/053_电风扇1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 471075,
+      "sha256": "cdfb328230cd761cb0b375529c217628b63069ba4e5474c590d71d02a71b9673"
+    },
+    {
+      "id": "054",
+      "name": "电风扇2",
+      "category": "sleep",
+      "animation": "ANIM/ElectricFan-2",
+      "path": "memes/sleep/054_电风扇2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 482214,
+      "sha256": "a23a88f79f87dfba201eb1af3824bd89eeb04bd8ee6388101ea4ca6e7623b555"
+    },
+    {
+      "id": "055",
+      "name": "叹号",
+      "category": "surprised",
+      "animation": "ANIM/Exclamation",
+      "path": "memes/surprised/055_叹号.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 23,
+      "duration_s": 1.167,
+      "bytes": 455381,
+      "sha256": "f0f615ef981ef183972a23dcf9db70a92b7731ea2dd22e7431474b6bc0dde236"
+    },
+    {
+      "id": "056",
+      "name": "烧1",
+      "category": "angry",
+      "animation": "ANIM/Fire-1",
+      "path": "memes/angry/056_烧1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 1.6,
+      "bytes": 336224,
+      "sha256": "9ea70f0f3e02a129d95227bdab122a0e2ce321f33e5d41762c0043226463ac31"
+    },
+    {
+      "id": "057",
+      "name": "烧2",
+      "category": "angry",
+      "animation": "ANIM/Fire-2",
+      "path": "memes/angry/057_烧2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 1.6,
+      "bytes": 331060,
+      "sha256": "0b8a8f50f41e8f8f7827f4ec6c225446079bfbcf826179232cf9d75e8b0f0e9c"
+    },
+    {
+      "id": "058",
+      "name": "折扇",
+      "category": "entertainment",
+      "animation": "ANIM/FoldingFans",
+      "path": "memes/entertainment/058_折扇.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 27,
+      "duration_s": 1.333,
+      "bytes": 499335,
+      "sha256": "fae9e016aa52052c2a6bc875cd0b353a4d13b6832f47029e08706ae4e02d8802"
+    },
+    {
+      "id": "059",
+      "name": "打游戏",
+      "category": "entertainment",
+      "animation": "ANIM/Game",
+      "path": "memes/entertainment/059_打游戏.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.8,
+      "bytes": 338146,
+      "sha256": "f0201cd5ec97adfb2ac322552637ff8db914deba6986a718463939c8a4f54f67"
+    },
+    {
+      "id": "060",
+      "name": "被击中(Bits)",
+      "category": "money",
+      "animation": "ANIM/GetHit-Bits",
+      "path": "memes/money/060_被击中(Bits).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.833,
+      "bytes": 351384,
+      "sha256": "77aad08a019ef849d99272d42544c7dcc07f7713ab7c178169ac18d34278bb64"
+    },
+    {
+      "id": "061",
+      "name": "被击中(硬币)",
+      "category": "money",
+      "animation": "ANIM/GetHit-Coin",
+      "path": "memes/money/061_被击中(硬币).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.833,
+      "bytes": 354964,
+      "sha256": "814647ed3ff26be81fbe57aa7277ee4efc6ab1666427182595aa480656dc3da2"
+    },
+    {
+      "id": "062",
+      "name": "被击中(爱心)",
+      "category": "like",
+      "animation": "ANIM/GetHit-Heart",
+      "path": "memes/like/062_被击中(爱心).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.833,
+      "bytes": 352092,
+      "sha256": "899a93d96e0ca2b1202fccdf998fc7417bd83985817b9b613d8e0fd60ae3769f"
+    },
+    {
+      "id": "063",
+      "name": "被击中(拖鞋)",
+      "category": "angry",
+      "animation": "ANIM/GetHit-Slipper",
+      "path": "memes/angry/063_被击中(拖鞋).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 17,
+      "duration_s": 0.833,
+      "bytes": 378947,
+      "sha256": "9d8447840cf404fa15034becb39778cad25733f84b1cb7c7175a27b3c45690fb"
+    },
+    {
+      "id": "064",
+      "name": "礼物1",
+      "category": "like",
+      "animation": "ANIM/Gift-1",
+      "path": "memes/like/064_礼物1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 17,
+      "duration_s": 1.733,
+      "bytes": 332575,
+      "sha256": "4c234b0760ed53efb78ca0839b14c5c3389698d7a326556511745872d64847f4"
+    },
+    {
+      "id": "065",
+      "name": "礼物2",
+      "category": "like",
+      "animation": "ANIM/Gift-2",
+      "path": "memes/like/065_礼物2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 276111,
+      "sha256": "aa19917b1d7e146fc58c376f3b6a272539482853d80448782e1cec4ce5cfe56e"
+    },
+    {
+      "id": "066",
+      "name": "打招呼1",
+      "category": "greeting",
+      "animation": "ANIM/Greeting-1",
+      "path": "memes/greeting/066_打招呼1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.333,
+      "bytes": 401981,
+      "sha256": "ae905dd191831bf74070135de36e25ae5cc2315e75d0411d08d2b4d5bbab5e06"
+    },
+    {
+      "id": "067",
+      "name": "打招呼2",
+      "category": "greeting",
+      "animation": "ANIM/Greeting-2",
+      "path": "memes/greeting/067_打招呼2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 399498,
+      "sha256": "37044ffbfe681e6f7f06dfbbcf1664a6510799418b3f07754b2ea555f7538fed"
+    },
+    {
+      "id": "068",
+      "name": "吉他",
+      "category": "entertainment",
+      "animation": "ANIM/Guitar",
+      "path": "memes/entertainment/068_吉他.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 27,
+      "duration_s": 1.333,
+      "bytes": 499412,
+      "sha256": "923480b404563cfa1d3e60007d715631981c5cd9eee451f857c661677d3cbd25"
+    },
+    {
+      "id": "069",
+      "name": "枪",
+      "category": "angry",
+      "animation": "ANIM/Gun-TriggerHappy",
+      "path": "memes/angry/069_枪.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 278232,
+      "sha256": "ec45b80f366121f9433ef4cecff7f0de372ffea076151c7f3613a356d7edbd90"
+    },
+    {
+      "id": "070",
+      "name": "点头",
+      "category": "like",
+      "animation": "ANIM/Head-Nod",
+      "path": "memes/like/070_点头.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.8,
+      "bytes": 343861,
+      "sha256": "7ff1e698f46214d282fcbbb073a1938cae459773b7942bf5562d52446936b59d"
+    },
+    {
+      "id": "071",
+      "name": "摇头",
+      "category": "angry",
+      "animation": "ANIM/Head-Shake",
+      "path": "memes/angry/071_摇头.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 278141,
+      "sha256": "8d08ada76501502a40f68cc7ef8315dd53ff408f7477a77ce3d77e193c3d58ac"
+    },
+    {
+      "id": "072",
+      "name": "催眠",
+      "category": "like",
+      "animation": "ANIM/Hypnosis",
+      "path": "memes/like/072_催眠.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 406790,
+      "sha256": "65d7978bc008b77e141661ca52c62930221ed4d4dd461dc6a3c970d9bd4e2f26"
+    },
+    {
+      "id": "073",
+      "name": "主意",
+      "category": "confused",
+      "animation": "ANIM/Idea",
+      "path": "memes/confused/073_主意.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 280468,
+      "sha256": "82742b0a405793dcaaaa5f99488e55023edda6bbf25d5fdb43069a3adb1f15e6"
+    },
+    {
+      "id": "074",
+      "name": "坐牢1",
+      "category": "sad",
+      "animation": "ANIM/Jail-1",
+      "path": "memes/sad/074_坐牢1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 25,
+      "duration_s": 1.267,
+      "bytes": 391994,
+      "sha256": "6e9923c306fd5bc6fc9268a7c43e09a74bae80ad11e376352e18e6955c739074"
+    },
+    {
+      "id": "075",
+      "name": "坐牢2",
+      "category": "sad",
+      "animation": "ANIM/Jail-2",
+      "path": "memes/sad/075_坐牢2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.2,
+      "bytes": 127464,
+      "sha256": "c7a842a3e7bac06664eb2a6343b9a65568373302ef7ee87b718831342dd89615"
+    },
+    {
+      "id": "076",
+      "name": "刀1",
+      "category": "angry",
+      "animation": "ANIM/Knife-1",
+      "path": "memes/angry/076_刀1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 23,
+      "duration_s": 1.167,
+      "bytes": 496218,
+      "sha256": "1d583c6b459d96fd9d7ee5a9d5093f9f6833d8e5f351ac52e0971ebe969ef5a1"
+    },
+    {
+      "id": "077",
+      "name": "刀2",
+      "category": "angry",
+      "animation": "ANIM/Knife-2",
+      "path": "memes/angry/077_刀2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 12,
+      "duration_s": 1.167,
+      "bytes": 298618,
+      "sha256": "ea05425c4be79eaff60d3facd9a3c4d7669f5d94119a0f1a5e5e3c1565e4e26e"
+    },
+    {
+      "id": "078",
+      "name": "笑",
+      "category": "happy",
+      "animation": "ANIM/Laugh",
+      "path": "memes/happy/078_笑.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 428169,
+      "sha256": "4db79100a30f97bd96b2393904c7c51513be7145b067f678a61bb61536cab842"
+    },
+    {
+      "id": "079",
+      "name": "笑(指)",
+      "category": "happy",
+      "animation": "ANIM/Laugh-Point",
+      "path": "memes/happy/079_笑(指).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 433560,
+      "sha256": "5aa1fcfa0fa02c8c2f35d37e91d23e2eab152a5b6e30dae6b9c32aebf3dc62fa"
+    },
+    {
+      "id": "080",
+      "name": "舔舔",
+      "category": "shy",
+      "animation": "ANIM/Lick",
+      "path": "memes/shy/080_舔舔.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 467067,
+      "sha256": "7309d7cf1bbfb63236e0cc44f820ac202f98611efd1cc5ae646e4b22861a52fe"
+    },
+    {
+      "id": "081",
+      "name": "荧光棒1",
+      "category": "entertainment",
+      "animation": "ANIM/Lightstick-1",
+      "path": "memes/entertainment/081_荧光棒1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 424571,
+      "sha256": "98156bfc0083df4985f7783207787b05932063b7bb9e1fe394d8b6712fe3b0fd"
+    },
+    {
+      "id": "082",
+      "name": "荧光棒2",
+      "category": "entertainment",
+      "animation": "ANIM/Lightstick-2",
+      "path": "memes/entertainment/082_荧光棒2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 423715,
+      "sha256": "8576736f6835e6172c2450163ecc94a9e0b0c0e96546dc7df6e0f318877d19e6"
+    },
+    {
+      "id": "083",
+      "name": "情书",
+      "category": "shy",
+      "animation": "ANIM/LoveLetter",
+      "path": "memes/shy/083_情书.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 1.333,
+      "bytes": 291537,
+      "sha256": "12d64f2b9677935acd6ab76545846bdcba42e54be73eeb4e8a9321f671922c74"
+    },
+    {
+      "id": "084",
+      "name": "冒泡1",
+      "category": "greeting",
+      "animation": "ANIM/Lurk-1",
+      "path": "memes/greeting/084_冒泡1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 24,
+      "duration_s": 1.333,
+      "bytes": 344770,
+      "sha256": "8c02aae3474aa9352a0bc8712fa5580f26d8d8fb2640ab952d1610736b4437b3"
+    },
+    {
+      "id": "085",
+      "name": "冒泡2",
+      "category": "greeting",
+      "animation": "ANIM/Lurk-2",
+      "path": "memes/greeting/085_冒泡2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.333,
+      "bytes": 292867,
+      "sha256": "a1f0644517ec285287078413c713a9eb58c9b0b9c1b8fa56b7c2ba8ac03274d2"
+    },
+    {
+      "id": "086",
+      "name": "爱心1",
+      "category": "like",
+      "animation": "ANIM/Luv-1",
+      "path": "memes/like/086_爱心1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.167,
+      "bytes": 388089,
+      "sha256": "56c1ad802077f35b473b822b3d03f7fce701659202e5d89810d3c9b8f65b8d6f"
+    },
+    {
+      "id": "087",
+      "name": "爱心2",
+      "category": "like",
+      "animation": "ANIM/Luv-2",
+      "path": "memes/like/087_爱心2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.133,
+      "bytes": 390273,
+      "sha256": "4f331338b24d9601ddc967b3a06c122f889ebbc733ec9b2cae24a356693910a3"
+    },
+    {
+      "id": "088",
+      "name": "爱心3",
+      "category": "like",
+      "animation": "ANIM/Luv-3",
+      "path": "memes/like/088_爱心3.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.933,
+      "bytes": 394180,
+      "sha256": "929f8f8e98a2993d9b376bc4a75a3fe131fc8bdb13b29fed5725e51bbaa60c07"
+    },
+    {
+      "id": "089",
+      "name": "魔法",
+      "category": "entertainment",
+      "animation": "ANIM/Magic",
+      "path": "memes/entertainment/089_魔法.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 284567,
+      "sha256": "9671d5dcd422a204bfcd1dba1f091280a6725b16bf04023e6390799a25953714"
+    },
+    {
+      "id": "090",
+      "name": "扩音器",
+      "category": "greeting",
+      "animation": "ANIM/Megaphone",
+      "path": "memes/greeting/090_扩音器.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 239211,
+      "sha256": "2000dc86aa2a6eaab9626c738bcccaca4fcb8ceed1f957decbca94eb29b57d8c"
+    },
+    {
+      "id": "091",
+      "name": "钱",
+      "category": "money",
+      "animation": "ANIM/Money",
+      "path": "memes/money/091_钱.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 434417,
+      "sha256": "adedc50d5154e6036b32bf80b7a2d6c355a3eb25a8ff40d530e1fdb1ef299422"
+    },
+    {
+      "id": "092",
+      "name": "静音1",
+      "category": "mischief",
+      "animation": "ANIM/Mute-1",
+      "path": "memes/mischief/092_静音1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 17,
+      "duration_s": 1.0,
+      "bytes": 415157,
+      "sha256": "7ae90876d4bd862bf3f1be9d85631399b21c4bdbd216fa4133ecd04cbf233fa8"
+    },
+    {
+      "id": "093",
+      "name": "静音2",
+      "category": "mischief",
+      "animation": "ANIM/Mute-2",
+      "path": "memes/mischief/093_静音2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 17,
+      "duration_s": 1.667,
+      "bytes": 349465,
+      "sha256": "5cd137a297e9f532a7e458954c24d132db4ba35338838bd75a225f8a9109bc11"
+    },
+    {
+      "id": "094",
+      "name": "要米",
+      "category": "money",
+      "animation": "ANIM/NeedFood",
+      "path": "memes/money/094_要米.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 17,
+      "duration_s": 1.667,
+      "bytes": 398306,
+      "sha256": "3e9af196030400345f52cd2a382d46bd10ab0bf06ba5e8a43ebca335a6cd7af6"
+    },
+    {
+      "id": "095",
+      "name": "紧张1",
+      "category": "shy",
+      "animation": "ANIM/Nervous-1",
+      "path": "memes/shy/095_紧张1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 24,
+      "duration_s": 1.2,
+      "bytes": 448330,
+      "sha256": "62c31ecbc80b2dbc1bb1bbfb8d454f5aba72fd20be3137d98c5e10228df3cdb2"
+    },
+    {
+      "id": "096",
+      "name": "紧张2",
+      "category": "shy",
+      "animation": "ANIM/Nervous-2",
+      "path": "memes/shy/096_紧张2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 24,
+      "duration_s": 1.2,
+      "bytes": 468055,
+      "sha256": "6cfcad2348e6b063006de842c8f73aecb3602a455e3f53376b2267835344b8ef"
+    },
+    {
+      "id": "097",
+      "name": "记录1",
+      "category": "work",
+      "animation": "ANIM/Noted-1",
+      "path": "memes/work/097_记录1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.667,
+      "bytes": 391756,
+      "sha256": "d1b91e9d3647848b238bebdee499dbce4c806a3c06a93db7f550b4ff0d928bb6"
+    },
+    {
+      "id": "098",
+      "name": "记录2",
+      "category": "work",
+      "animation": "ANIM/Noted-2",
+      "path": "memes/work/098_记录2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 423404,
+      "sha256": "3cdf8b8db99203e04d12cedda34491f802f1ee4daa3333f6b8f3f3ce7418e656"
+    },
+    {
+      "id": "099",
+      "name": "带薪拉屎(简单模式)",
+      "category": "work",
+      "animation": "ANIM/PaidBreak-EasyMode",
+      "path": "memes/work/099_带薪拉屎(简单模式).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 284130,
+      "sha256": "da2d146d356f933d3eec989edf05660590f4b1477799b653baf771420fb8f867"
+    },
+    {
+      "id": "100",
+      "name": "带薪拉屎(困难模式)",
+      "category": "sad",
+      "animation": "ANIM/PaidBreak-HardMode",
+      "path": "memes/sad/100_带薪拉屎(困难模式).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.167,
+      "bytes": 405794,
+      "sha256": "256cf1e7eecfc6c4de7bf3518a4a63c3faf53306e1e45d63046db4cac1e25811"
+    },
+    {
+      "id": "101",
+      "name": "摸头",
+      "category": "comfort",
+      "animation": "ANIM/Pat",
+      "path": "memes/comfort/101_摸头.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 269955,
+      "sha256": "2849cf229092df7e79eaf3aedf817fbf129326c20078ba323333836d7e8344d2"
+    },
+    {
+      "id": "102",
+      "name": "PNGTuber闲置",
+      "category": "greeting",
+      "animation": "ANIM/PNGTuber-Idle",
+      "path": "memes/greeting/102_PNGTuber闲置.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 431228,
+      "sha256": "4457169c4f02a52f209f8f1fa93874101be3cf803bdc266cde5385f14b15a2fa"
+    },
+    {
+      "id": "103",
+      "name": "PNGTuber闲置2",
+      "category": "surprised",
+      "animation": "ANIM/PNGTuber-Idle2",
+      "path": "memes/surprised/103_PNGTuber闲置2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 425298,
+      "sha256": "16865ec87379937ee9f7e55f25555bd77fa22a17b34b067ff6aef7d425e3c156"
+    },
+    {
+      "id": "104",
+      "name": "PNGTuber加载",
+      "category": "confused",
+      "animation": "ANIM/PNGTuber-Loading",
+      "path": "memes/confused/104_PNGTuber加载.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 441101,
+      "sha256": "a3abc40aca9ad25e3789e0cc6c0fa945ee4b79da881771e6cd46ddbb3fac7a1e"
+    },
+    {
+      "id": "105",
+      "name": "PNGTuber说话",
+      "category": "entertainment",
+      "animation": "ANIM/PNGTuber-Talk",
+      "path": "memes/entertainment/105_PNGTuber说话.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 237776,
+      "sha256": "412c651fdb219025d4217d627c749dee0a33255876fc26c3dcd3fbf14f6b9789"
+    },
+    {
+      "id": "106",
+      "name": "PNGTuber说话2",
+      "category": "confused",
+      "animation": "ANIM/PNGTuber-Talk2",
+      "path": "memes/confused/106_PNGTuber说话2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 234310,
+      "sha256": "0431c61e196eacd430208be26b8010320c8999d45cfbf050244e7525151d222e"
+    },
+    {
+      "id": "107",
+      "name": "PNGTuber说教",
+      "category": "entertainment",
+      "animation": "ANIM/PNGTuber-Yap",
+      "path": "memes/entertainment/107_PNGTuber说教.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 237642,
+      "sha256": "369e348e4772c6e206439b449fd9b4bfecabdee63c9183e58915903aee0cad77"
+    },
+    {
+      "id": "108",
+      "name": "指",
+      "category": "angry",
+      "animation": "ANIM/Point",
+      "path": "memes/angry/108_指.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.8,
+      "bytes": 344695,
+      "sha256": "85109aef0c9e9abe4f7ddf00d904b5f3af5b58f94b5868d6b79a979868adf45c"
+    },
+    {
+      "id": "109",
+      "name": "Popcat帧",
+      "category": "entertainment",
+      "animation": "ANIM/Popcat-Frame",
+      "path": "memes/entertainment/109_Popcat帧.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 2,
+      "duration_s": 0.4,
+      "bytes": 42688,
+      "sha256": "750ab17348f0e6a9e640f606ba437b0736d30193fa60d369aeba5e854edf499f"
+    },
+    {
+      "id": "110",
+      "name": "Popcat平滑",
+      "category": "entertainment",
+      "animation": "ANIM/Popcat-Smooth",
+      "path": "memes/entertainment/110_Popcat平滑.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.4,
+      "bytes": 169581,
+      "sha256": "a1e09bef6413d4c398568de1dcf0f01474c850137cd4b75340a9cc44ddc17dca"
+    },
+    {
+      "id": "111",
+      "name": "问号",
+      "category": "confused",
+      "animation": "ANIM/Question",
+      "path": "memes/confused/111_问号.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 12,
+      "duration_s": 1.167,
+      "bytes": 275189,
+      "sha256": "f6b104dbbe8104500396f3862fbcd6f8798c071898faa34e74344306a43c1cab"
+    },
+    {
+      "id": "112",
+      "name": "Raid1",
+      "category": "work",
+      "animation": "ANIM/Raid-1",
+      "path": "memes/work/112_Raid1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 27,
+      "duration_s": 1.333,
+      "bytes": 497268,
+      "sha256": "828a25f3fac6e411ded8d2672efc9d5e77d3277aed5f9de275103b8de0e45039"
+    },
+    {
+      "id": "113",
+      "name": "Raid2",
+      "category": "work",
+      "animation": "ANIM/Raid-2",
+      "path": "memes/work/113_Raid2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 31,
+      "duration_s": 2.1,
+      "bytes": 472304,
+      "sha256": "07904a8dbef074f4464b3c45064a8e0583d8b6d968d53730fe74a99d11ebac95"
+    },
+    {
+      "id": "114",
+      "name": "Redpacket-1",
+      "category": "money",
+      "animation": "ANIM/Redpacket-1",
+      "path": "memes/money/114_Redpacket-1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 430111,
+      "sha256": "198e8908d15a12f00109fd0c1207465b7295fce14221f4a6a0578362c2900dd2"
+    },
+    {
+      "id": "115",
+      "name": "红包2",
+      "category": "money",
+      "animation": "ANIM/RedPacket-2",
+      "path": "memes/money/115_红包2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 15,
+      "duration_s": 1.8,
+      "bytes": 302811,
+      "sha256": "29cb4c2571e287690aeb672420538d057f188e3ac72251b1e9514d6a64b63824"
+    },
+    {
+      "id": "116",
+      "name": "反转",
+      "category": "mischief",
+      "animation": "ANIM/Reverse",
+      "path": "memes/mischief/116_反转.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 23,
+      "duration_s": 1.367,
+      "bytes": 499206,
+      "sha256": "6986711b2be9aca3efda45cdf0822ddb9b94ba07dfc07eed0354a5d1e70fdbb7"
+    },
+    {
+      "id": "117",
+      "name": "玫瑰",
+      "category": "like",
+      "animation": "ANIM/Rose",
+      "path": "memes/like/117_玫瑰.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 281725,
+      "sha256": "e6a0c8304286d0b37cdbac0e24606f4bdddbc00d76473ff3a0a546eef3553b51"
+    },
+    {
+      "id": "118",
+      "name": "害怕1",
+      "category": "sad",
+      "animation": "ANIM/Scared-1",
+      "path": "memes/sad/118_害怕1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.2,
+      "bytes": 174220,
+      "sha256": "9a435f5577fac9bcec61fc4e2df22f8905c0042571517b45ba9fcc8b94719611"
+    },
+    {
+      "id": "119",
+      "name": "害怕2",
+      "category": "sad",
+      "animation": "ANIM/Scared-2",
+      "path": "memes/sad/119_害怕2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.2,
+      "bytes": 178201,
+      "sha256": "0aa38d79a958c8560141e8852c41ad7c72254913ab2c70a876efd42c4acfa915"
+    },
+    {
+      "id": "120",
+      "name": "得分(0分)",
+      "category": "mischief",
+      "animation": "ANIM/Score-0Point",
+      "path": "memes/mischief/120_得分(0分).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 411219,
+      "sha256": "8d8eed87b82ad334707f3c8369bb7a18c7831fc9186af77214101d8b99f44318"
+    },
+    {
+      "id": "121",
+      "name": "得分(10分)",
+      "category": "happy",
+      "animation": "ANIM/Score-10Point",
+      "path": "memes/happy/121_得分(10分).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 411106,
+      "sha256": "3221c724f308ab5c548ce07e3d449ccb9c70fd51e0e21ccd49e0103ed443f9f8"
+    },
+    {
+      "id": "122",
+      "name": "害羞1",
+      "category": "shy",
+      "animation": "ANIM/Shy-1",
+      "path": "memes/shy/122_害羞1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 424333,
+      "sha256": "8e8152e97334dde45ba0813ccc669dac4181244359a338109c7b48b42bbc67d6"
+    },
+    {
+      "id": "123",
+      "name": "害羞2",
+      "category": "shy",
+      "animation": "ANIM/Shy-2",
+      "path": "memes/shy/123_害羞2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 423469,
+      "sha256": "4b7cc738176c754224699370df937e0050dc22c12c0d812aec944f4afdd0172e"
+    },
+    {
+      "id": "124",
+      "name": "唱歌",
+      "category": "entertainment",
+      "animation": "ANIM/Sing",
+      "path": "memes/entertainment/124_唱歌.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 24,
+      "duration_s": 1.2,
+      "bytes": 463385,
+      "sha256": "2f53c98c5f493f990ce77e7b5aa369877925f1e801347fc284c79d7381a7c20c"
+    },
+    {
+      "id": "125",
+      "name": "六七",
+      "category": "entertainment",
+      "animation": "ANIM/SixSeven",
+      "path": "memes/entertainment/125_六七.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 268684,
+      "sha256": "d03af732d79904c5d0600e1edc57d8c1824c3c69ee315b11403abe21a75cfad3"
+    },
+    {
+      "id": "126",
+      "name": "六七(呆)",
+      "category": "confused",
+      "animation": "ANIM/SixSeven-Dum",
+      "path": "memes/confused/126_六七(呆).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 267718,
+      "sha256": "a7817ab64ab4fa25b398aa6fb2f6462da79b02d834d85ab5e58fa78bea8af03c"
+    },
+    {
+      "id": "127",
+      "name": "睡觉(普通)",
+      "category": "sleep",
+      "animation": "ANIM/Sleep-Normal",
+      "path": "memes/sleep/127_睡觉(普通).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.667,
+      "bytes": 385101,
+      "sha256": "1d7a8c85c3ac2444a38c8e61801c4442ef0669e0116284541db5c2478213eaf2"
+    },
+    {
+      "id": "128",
+      "name": "睡觉(准备阶段1)",
+      "category": "sleep",
+      "animation": "ANIM/Sleep-Preparing-Stage1",
+      "path": "memes/sleep/128_睡觉(准备阶段1).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 2.0,
+      "bytes": 310987,
+      "sha256": "804a7705597083c7f013c659ce2f0f3410447d2d423674d85336bc6f3468e0f2"
+    },
+    {
+      "id": "129",
+      "name": "睡觉(准备阶段2)",
+      "category": "sleep",
+      "animation": "ANIM/Sleep-Preparing-Stage2",
+      "path": "memes/sleep/129_睡觉(准备阶段2).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 15,
+      "duration_s": 2.0,
+      "bytes": 292799,
+      "sha256": "1e8110f21d6885e590f3b5e5ec211c07bb5480ad76cec4e68947f4166cba32e7"
+    },
+    {
+      "id": "130",
+      "name": "睡觉(UU)",
+      "category": "sleep",
+      "animation": "ANIM/Sleep-UU",
+      "path": "memes/sleep/130_睡觉(UU).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.667,
+      "bytes": 393900,
+      "sha256": "af147af62c123d16e990137314ceddf91bb3eb688ea8fef3aab59143dab81d8a"
+    },
+    {
+      "id": "131",
+      "name": "拖鞋1",
+      "category": "angry",
+      "animation": "ANIM/Slipper-1",
+      "path": "memes/angry/131_拖鞋1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.4,
+      "bytes": 171844,
+      "sha256": "883389d3b2061aead437d3cd3e7e359a3d5c34bd0c65f1bfbbf8db74a370ffc8"
+    },
+    {
+      "id": "132",
+      "name": "拖鞋2",
+      "category": "angry",
+      "animation": "ANIM/Slipper-2",
+      "path": "memes/angry/132_拖鞋2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.333,
+      "bytes": 407297,
+      "sha256": "efe9117b5f2a1285b7f1490f9f2eb135d1ca0193e8876207532ca4a6750b23ac"
+    },
+    {
+      "id": "133",
+      "name": "期待1",
+      "category": "surprised",
+      "animation": "ANIM/Sparkling-1",
+      "path": "memes/surprised/133_期待1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.667,
+      "bytes": 396445,
+      "sha256": "0e7b62eb479d4d61832e15a542833071074d1700817c0942840f71cc306aed96"
+    },
+    {
+      "id": "134",
+      "name": "期待2",
+      "category": "surprised",
+      "animation": "ANIM/Sparkling-2",
+      "path": "memes/surprised/134_期待2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 281989,
+      "sha256": "f45a83a6fa9f9ce3ff94d516fe8f66a417c29022a3d926a077e5283ce353bf40"
+    },
+    {
+      "id": "135",
+      "name": "喷剂",
+      "category": "angry",
+      "animation": "ANIM/Spray",
+      "path": "memes/angry/135_喷剂.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.4,
+      "bytes": 283079,
+      "sha256": "eee11ab5fde3c9aad2cc4594fc2316c548fe0a6b0d79f9c674dc925eccc9a556"
+    },
+    {
+      "id": "136",
+      "name": "停止工作",
+      "category": "sad",
+      "animation": "ANIM/StopsWorking",
+      "path": "memes/sad/136_停止工作.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 393830,
+      "sha256": "2c00eff63404d0cff7f690fe3039d275e20b5b75e633a41d99aa7ef4916e88df"
+    },
+    {
+      "id": "137",
+      "name": "墨镜反光",
+      "category": "like",
+      "animation": "ANIM/Sunglasses-Gleam",
+      "path": "memes/like/137_墨镜反光.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 15,
+      "duration_s": 1.667,
+      "bytes": 289194,
+      "sha256": "c1035939332488cff4c9b1bc63a3166103b0e0ea0eed02cb99ee8c7c5c7cabe4"
+    },
+    {
+      "id": "138",
+      "name": "墨镜循环",
+      "category": "happy",
+      "animation": "ANIM/Sunglasses-Loop",
+      "path": "memes/happy/138_墨镜循环.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 27,
+      "duration_s": 1.333,
+      "bytes": 498458,
+      "sha256": "38ee288cbd267ae37d9bd38df0327c3507bce57098bf3d65da6f38604e3fa74f"
+    },
+    {
+      "id": "139",
+      "name": "像素墨镜反光",
+      "category": "like",
+      "animation": "ANIM/Sunglasses-PixelGleam",
+      "path": "memes/like/139_像素墨镜反光.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 15,
+      "duration_s": 1.667,
+      "bytes": 290463,
+      "sha256": "890fc2b8909b3e6c56d8e5a0e307093fa5e5d43ee24f30e1abd6ced1aafce102"
+    },
+    {
+      "id": "140",
+      "name": "摘掉墨镜",
+      "category": "like",
+      "animation": "ANIM/Sunglasses-Remove",
+      "path": "memes/like/140_摘掉墨镜.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.933,
+      "bytes": 396397,
+      "sha256": "42d5740e01e9ffc0f08c9b9fc116dc73d8fd804abf445d571152e6bc93f6e4d2"
+    },
+    {
+      "id": "141",
+      "name": "惊吓",
+      "category": "surprised",
+      "animation": "ANIM/Surprise",
+      "path": "memes/surprised/141_惊吓.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 23,
+      "duration_s": 1.167,
+      "bytes": 495519,
+      "sha256": "4c531e2a38d896e1b5d908490bd55a4ada8652084a9a8d52f9436139a8cfb095"
+    },
+    {
+      "id": "142",
+      "name": "拍蝇",
+      "category": "angry",
+      "animation": "ANIM/Swatter",
+      "path": "memes/angry/142_拍蝇.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 12,
+      "duration_s": 0.604,
+      "bytes": 260644,
+      "sha256": "e120e8b7be2533e736e9384b62038ac0e789fc445d182fef3ae845582c7442ef"
+    },
+    {
+      "id": "143",
+      "name": "汗",
+      "category": "sad",
+      "animation": "ANIM/Sweat",
+      "path": "memes/sad/143_汗.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.333,
+      "bytes": 279572,
+      "sha256": "9de0c3e5619669d7b5e65d1dd4bea41c8a9a50f4e666cc19ef3d5d6d1f94e355"
+    },
+    {
+      "id": "144",
+      "name": "画板",
+      "category": "entertainment",
+      "animation": "ANIM/Tablet",
+      "path": "memes/entertainment/144_画板.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 0.8,
+      "bytes": 339616,
+      "sha256": "0b314eff88a7acb916d0aa7ce06fdb42ef45d18388a101a7db14065c4cbd712d"
+    },
+    {
+      "id": "145",
+      "name": "摇尾巴",
+      "category": "happy",
+      "animation": "ANIM/TailWag",
+      "path": "memes/happy/145_摇尾巴.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 47406,
+      "sha256": "5a0863dd54130da1f82c7c5880fbf3df877783a208e5e3280b8052bdfba53c23"
+    },
+    {
+      "id": "146",
+      "name": "拿走我的钱",
+      "category": "money",
+      "animation": "ANIM/TakeMyMoney",
+      "path": "memes/money/146_拿走我的钱.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 23,
+      "duration_s": 1.167,
+      "bytes": 488413,
+      "sha256": "addc05674cf16b1066c748db01434638700b98d259334a49a79723c892e42c0e"
+    },
+    {
+      "id": "147",
+      "name": "胶带",
+      "category": "comfort",
+      "animation": "ANIM/Tape",
+      "path": "memes/comfort/147_胶带.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 14,
+      "duration_s": 1.4,
+      "bytes": 277810,
+      "sha256": "3efb1600db1b4c58306337cb84af5c11269b0f2bec1bf1341aabe56c6b0a6fac"
+    },
+    {
+      "id": "148",
+      "name": "思考（自信地）",
+      "category": "confused",
+      "animation": "ANIM/Think-Confident",
+      "path": "memes/confused/148_思考（自信地）.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 430039,
+      "sha256": "39324880bc789dd8738bed4ead2acd584c1efdddf3b8f7092f5c00022c8adb4c"
+    },
+    {
+      "id": "149",
+      "name": "思考（认真地）",
+      "category": "confused",
+      "animation": "ANIM/Think-Serious",
+      "path": "memes/confused/149_思考（认真地）.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 440131,
+      "sha256": "c3cadca222e7571d2e378b2cc469c85c3eedf36fdd3319c282cd3b8230d1dc38"
+    },
+    {
+      "id": "150",
+      "name": "一切都好1",
+      "category": "comfort",
+      "animation": "ANIM/ThisIsFine-1",
+      "path": "memes/comfort/150_一切都好1.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 1.6,
+      "bytes": 311732,
+      "sha256": "67449a1abfdf586c4c99425bdb5ffc4c3a7b30c5f4cc1046cd1f69ccf748edf0"
+    },
+    {
+      "id": "151",
+      "name": "一切都好2",
+      "category": "comfort",
+      "animation": "ANIM/ThisIsFine-2",
+      "path": "memes/comfort/151_一切都好2.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 1.6,
+      "bytes": 313044,
+      "sha256": "f1397ff3d1fea9003a4ea03bd2f78707285f511ce3eb1ad3a1dcdbb719afc7a2"
+    },
+    {
+      "id": "152",
+      "name": "一切都好3",
+      "category": "comfort",
+      "animation": "ANIM/ThisIsFine-3",
+      "path": "memes/comfort/152_一切都好3.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 16,
+      "duration_s": 1.6,
+      "bytes": 308383,
+      "sha256": "c5d52f00e9128e6b116bed763dec9642ff1ec15feb8d83005eedd7d2f00e8bcf"
+    },
+    {
+      "id": "153",
+      "name": "反向点赞",
+      "category": "angry",
+      "animation": "ANIM/ThumbDown",
+      "path": "memes/angry/153_反向点赞.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 433073,
+      "sha256": "a705b76072b52578f3138243a6793f338af4e17adc1c460466e53ae14998d8ad"
+    },
+    {
+      "id": "154",
+      "name": "点赞",
+      "category": "like",
+      "animation": "ANIM/ThumbUp",
+      "path": "memes/like/154_点赞.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 434534,
+      "sha256": "63909f48a6bf18df0ddf6beedae961cc360b65a771ff5222dba90e04f4f050be"
+    },
+    {
+      "id": "155",
+      "name": "垃圾桶",
+      "category": "sad",
+      "animation": "ANIM/TrashBin",
+      "path": "memes/sad/155_垃圾桶.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.2,
+      "bytes": 160297,
+      "sha256": "6f54edea2496a773ee6efd4062a23ac5226fd8477bc05860aac9770e9bab3f07"
+    },
+    {
+      "id": "156",
+      "name": "TrashTuber闲置",
+      "category": "greeting",
+      "animation": "ANIM/TrashTuber-Idle",
+      "path": "memes/greeting/156_TrashTuber闲置.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 391337,
+      "sha256": "4c73c482c96ddc06ed6a23a848c99fd6c3205d4331f44ce90751610d6bb62b65"
+    },
+    {
+      "id": "157",
+      "name": "TrashTuber说话",
+      "category": "greeting",
+      "animation": "ANIM/TrashTuber-Talk",
+      "path": "memes/greeting/157_TrashTuber说话.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 217564,
+      "sha256": "bca26e86e2a82be56dc413c676e1f62077a23d5d4942efb81d9af27fa10d8c04"
+    },
+    {
+      "id": "158",
+      "name": "TrashTuber说教",
+      "category": "entertainment",
+      "animation": "ANIM/TrashTuber-Yap",
+      "path": "memes/entertainment/158_TrashTuber说教.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 11,
+      "duration_s": 0.533,
+      "bytes": 216972,
+      "sha256": "988773bc8f7d98296ed769524c83134382db0f7a9351252c3b60dbefd2161e02"
+    },
+    {
+      "id": "159",
+      "name": "打字(生气)",
+      "category": "work",
+      "animation": "ANIM/Type-Angry",
+      "path": "memes/work/159_打字(生气).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.333,
+      "bytes": 162935,
+      "sha256": "4e4eade5162033943a889e066ff885e42827236f37839811b177d83892e74dd5"
+    },
+    {
+      "id": "160",
+      "name": "打字(恼怒)",
+      "category": "work",
+      "animation": "ANIM/Type-Annoyed",
+      "path": "memes/work/160_打字(恼怒).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 8,
+      "duration_s": 0.333,
+      "bytes": 163468,
+      "sha256": "b703a2e07e07f92e760e01ad04b2e73bf806f1c1cfffaf7f074886334fa140c2"
+    },
+    {
+      "id": "161",
+      "name": "打字(普通)",
+      "category": "work",
+      "animation": "ANIM/Type-Normal",
+      "path": "memes/work/161_打字(普通).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 1.0,
+      "bytes": 410131,
+      "sha256": "12188d5b2904945a729e489684b14fcc0d59715ee76507fcb73af315babb82ae"
+    },
+    {
+      "id": "162",
+      "name": "眨眼Wink",
+      "category": "like",
+      "animation": "ANIM/Wink",
+      "path": "memes/like/162_眨眼Wink.gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 15,
+      "duration_s": 1.5,
+      "bytes": 301000,
+      "sha256": "9bdef3936f782f9fd69cc296f674fcbe628459462616c18295909035c096f2a9"
+    },
+    {
+      "id": "163",
+      "name": "工作(生气)",
+      "category": "work",
+      "animation": "ANIM/Work-Angry",
+      "path": "memes/work/163_工作(生气).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 361403,
+      "sha256": "2610e8c983e5da60cc3d8b347a377a29f6be2ef77e286afc06b67780cd4fece9"
+    },
+    {
+      "id": "164",
+      "name": "工作(小睡)",
+      "category": "sleep",
+      "animation": "ANIM/Work-Nap",
+      "path": "memes/sleep/164_工作(小睡).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 373247,
+      "sha256": "fc8b360811fbf4e4ca28be29834ff600d7ef1252e87e867d342c99c82d0f8cff"
+    },
+    {
+      "id": "165",
+      "name": "工作(普通)",
+      "category": "work",
+      "animation": "ANIM/Work-Normal",
+      "path": "memes/work/165_工作(普通).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 13,
+      "duration_s": 0.667,
+      "bytes": 258944,
+      "sha256": "eaaf2476d3de6b974ee392d3321ab4a8426b34a850a313a12880fbeec00393c4"
+    },
+    {
+      "id": "166",
+      "name": "工作(疲倦)",
+      "category": "sleep",
+      "animation": "ANIM/Work-Tired",
+      "path": "memes/sleep/166_工作(疲倦).gif",
+      "size": [
+        240,
+        240
+      ],
+      "frames": 20,
+      "duration_s": 2.0,
+      "bytes": 362366,
+      "sha256": "043455dce606816d2081feeae6b53e4749e00391d57c4b2d0047b3e4a6e0b60c"
+    }
+  ]
+}

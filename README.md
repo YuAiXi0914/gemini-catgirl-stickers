@@ -19,10 +19,14 @@
 
 ## 导入 AstrBot
 
-1. 选一个版本，将 ZIP 解压到 `data/plugin_data/meme_manager/packs/gemini-catgirl-stickers/`，确保 `manifest.json` 与 `memes/` 位于该目录下。
-2. 在 AstrBot 后台或插件配置中启用 `gemini-catgirl-stickers` 并重载插件。
+打开 AstrBot 表情包管理器的「资源广场 → 从 GitHub 安装」，填写对应参数，再点击「安装此来源」。
 
-两版使用同一个包 ID，切换版本时请选用其中一版。若你的 `meme_manager` 支持自定义 GitHub 源，可填写本仓库地址来导入仓库根目录的轻量版。
+| 选择 | GitHub 仓库 | 分支或版本 | 包所在目录 |
+| --- | --- | --- | --- |
+| **720HD 高清版（默认）** | YuAiXi0914/gemini-catgirl-stickers | main | . |
+| 240Lite 轻量版 | YuAiXi0914/gemini-catgirl-stickers | codex/240lite | . |
+
+安装后，在「设置中心 → 使用规则」设为默认表情包或绑定到指定会话、人格，再保存规则。也可从 Release 选择相应 ZIP，在「设置中心 → 导入与备份」中导入。两版共用一个包 ID，选其中一版安装。
 
 ## 15 种表情分类
 
